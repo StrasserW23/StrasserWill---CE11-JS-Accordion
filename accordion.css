@@ -11,12 +11,12 @@
 /* Accordion button
 ----------------------------------*/
 .accordion-button {
-  font-size: 1.25rem; /* Size of the button text */
+  font-size: 2rem; /* Size of the button text */
   font-weight: bold;
   color: black;
   text-align: left;
   padding: 1rem 0.5rem; /* Space inside the button */
-  background-color: #eeeeee; /* Background color of the button */
+  background-color: gray; /* Background color of the button */
   border: 1px solid silver; /* Border around the button */
   cursor: pointer; /* Changes the cursor to a pointer when hovering */
   width: 100%; /* Makes the button stretch across the full width */
@@ -25,7 +25,7 @@
 }
 
 .accordion-button:hover {
-  background-color: silver;/* Changes the background color when hovering */
+  background-color: pink;/* Changes the background color when hovering */
 }
 
 
@@ -50,7 +50,7 @@
 .accordion-content {
   max-height: 0; /* Starts closed with no visible height */
   overflow: hidden; /* Hides anything that extends beyond box */
-  background-color: #f7f7f7; /* Background color of the hidden/revealed content area */
+  background-color: pink; /* Background color of the hidden/revealed content area */
   border: 1px solid silver; /* Border around the content area */
   border-top: none; /* Removes top border so it connects more cleanly */
   padding: 0 1rem; /* Left and right padding when closed */
@@ -79,7 +79,7 @@
 ----------------------------------*/
 body {
   background-color: cornsilk; /* Background color for the whole page */
-  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-family: sans-serif;
 }
 
 .wrapper {
@@ -106,4 +106,36 @@ main {
 
 main li {
   margin: 0 0 1rem 2rem;
+}
+
+.accordion-button {
+  background-color: lightcoral;
+  color: white;
+  border-radius: 0.5rem;
+}
+
+
+.accordion-button:hover {
+  background-color: #357abd;
+}
+
+
+.accordion-button.open {
+  background-color: #2c5fa3;
+}
+
+
+.accordion-content {
+  transition: all 0.8s ease;
+}
+
+
+.accordion-content.open {
+  max-height: 250px;
+}
+
+
+body {
+  background-color: #eef5ff;
+  font-family: 'Segoe UI', sans-serif;
 }
